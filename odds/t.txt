@@ -1,0 +1,64 @@
+curl 'https://www.start975.com/sports-service/sv/compact/events?btg=1&c=&cl=3&d=&ec=&ev=&g=&hle=false&ic=false&ice=false&inl=false&l=3&lang=&lg=&lv=&me=0&me01=&mk=1&more=false&o=1&ot=1&pa=0&pimo=&pn=-1&pv=1&sp=12&tm=0&v=1774976842236&locale=zh_CN&_=1774977066397&withCredentials=true' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' \
+  -H 'cache-control: no-cache' \
+  -b 'dpJCA=h1ft; _sig=Ocy1PV1l3TTJNMll6VTVPRFkxTmpaa013OndJWDRmcGxiWndFZHRPWThyYWJvNTQ1dWY6NTQwMjIxNTI4Ojc3NDk3NjE4NzoyLjEyLjA6WXBVTEJwaWlDdw%3D%3D; _apt=YpULBpiiCw; skin=pa; lang=zh_CN; currentPage=sportPageContainer; _ga_5PLZ6DPTZ0=GS2.1.s1774976183$o1$g1$t1774976943$j52$l0$h0' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.start975.com/zh-cn/compact/sports/e-sports' \
+  -H 'sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0' \
+  -H 'x-app-data: dpJCA=h1ft;directusToken=TwEdnphtyxsfMpXoJkCkWaPsL2KJJ3lo' ;
+curl 'https://www.start975.com/sports-service/sv/compact/events?btg=1&c=&cl=3&d=&ec=&ev=&g=&hle=false&ic=false&ice=false&inl=false&l=3&lang=&lg=&lv=&me=0&me01=&mk=2&more=false&o=1&ot=1&pa=0&pimo=&pn=-1&pv=1&sp=12&tm=0&v=1774976839422&locale=zh_CN&_=1774977070387&withCredentials=true' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' \
+  -H 'cache-control: no-cache' \
+  -b 'dpJCA=h1ft; _sig=Ocy1PV1l3TTJNMll6VTVPRFkxTmpaa013OndJWDRmcGxiWndFZHRPWThyYWJvNTQ1dWY6NTQwMjIxNTI4Ojc3NDk3NjE4NzoyLjEyLjA6WXBVTEJwaWlDdw%3D%3D; _apt=YpULBpiiCw; skin=pa; lang=zh_CN; currentPage=sportPageContainer; _ga_5PLZ6DPTZ0=GS2.1.s1774976183$o1$g1$t1774976943$j52$l0$h0' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.start975.com/zh-cn/compact/sports/e-sports' \
+  -H 'sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0' \
+  -H 'x-app-data: dpJCA=h1ft;directusToken=TwEdnphtyxsfMpXoJkCkWaPsL2KJJ3lo' ;
+curl 'https://www.start975.com/sports-service/sv/compact/events?btg=1&c=&cl=3&d=&ec=&ev=&g=&hle=false&ic=false&ice=false&inl=false&l=3&lang=&lg=&lv=&me=0&me01=&mk=0&more=false&o=1&ot=1&pa=0&pimo=&pn=-1&pv=1&sp=12&tm=0&v=0&locale=zh_CN&_=1774977081245&withCredentials=true' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' \
+  -H 'cache-control: no-cache' \
+  -b 'dpJCA=h1ft; _sig=Ocy1PV1l3TTJNMll6VTVPRFkxTmpaa013OndJWDRmcGxiWndFZHRPWThyYWJvNTQ1dWY6NTQwMjIxNTI4Ojc3NDk3NjE4NzoyLjEyLjA6WXBVTEJwaWlDdw%3D%3D; _apt=YpULBpiiCw; skin=pa; lang=zh_CN; currentPage=sportPageContainer; _ga_5PLZ6DPTZ0=GS2.1.s1774976183$o1$g1$t1774976943$j52$l0$h0' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.start975.com/zh-cn/compact/sports/e-sports' \
+  -H 'sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0' \
+  -H 'x-app-data: dpJCA=h1ft;directusToken=TwEdnphtyxsfMpXoJkCkWaPsL2KJJ3lo' ;
+curl 'https://www.start975.com/sports-service/sv/compact/events?btg=1&c=&cl=3&d=&ec=&ev=&g=&hle=false&ic=false&ice=false&inl=false&l=3&lang=&lg=&lv=&me=0&me01=&mk=0&more=false&o=1&ot=1&pa=0&pimo=&pn=-1&pv=1&sp=12&tm=0&v=1774976842236&locale=zh_CN&_=1774977127398&withCredentials=true' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6' \
+  -H 'cache-control: no-cache' \
+  -b 'dpJCA=h1ft; _sig=Ocy1PV1l3TTJNMll6VTVPRFkxTmpaa013OndJWDRmcGxiWndFZHRPWThyYWJvNTQ1dWY6NTQwMjIxNTI4Ojc3NDk3NjE4NzoyLjEyLjA6WXBVTEJwaWlDdw%3D%3D; _apt=YpULBpiiCw; skin=pa; lang=zh_CN; currentPage=sportPageContainer; _ga_5PLZ6DPTZ0=GS2.1.s1774976183$o1$g1$t1774976943$j52$l0$h0' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.start975.com/zh-cn/compact/sports/e-sports' \
+  -H 'sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0' \
+  -H 'x-app-data: dpJCA=h1ft;directusToken=TwEdnphtyxsfMpXoJkCkWaPsL2KJJ3lo'
